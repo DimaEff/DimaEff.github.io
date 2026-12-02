@@ -1,9 +1,11 @@
-# Dmitry Fominienkov — Full-Stack Developer
+# Dmitry Fominienkov (Дмитрий Фоминенков) — Full-Stack Developer
 
 > CV of Dmitry Fominienkov: full-stack developer (Node.js / Go / React) with 5+ years
 > of experience. Builds an edtech platform at iSmart and runs a multi-agent delivery
 > pipeline that takes tasks from spec to E2E-verified pull requests. Based in Da Nang,
 > Vietnam (UTC+7), open to remote worldwide.
+
+Also known as: Dmitry Fominenkov, Дмитрий Фоминенков, Dima Eff.
 
 ## Key facts
 
@@ -23,6 +25,7 @@
 ## CV representations
 
 - [CV page](https://dimaeff.github.io/): human-readable HTML CV with semantic markup.
+- [CV page in Russian](https://dimaeff.github.io/ru/): русскоязычная версия резюме.
 - [Full CV in Markdown](https://dimaeff.github.io/llms-full.txt): complete CV text for LLMs.
 - [Structured CV, JSON Resume](https://dimaeff.github.io/cv.json): machine-readable fields.
 - [Original plain text](https://dimaeff.github.io/cv.txt): exact whitespace and separators.

@@ -1,4 +1,7 @@
-# Dmitry Fominienkov
+# Dmitry Fominienkov (Дмитрий Фоминенков)
+
+Also known as: Dmitry Fominenkov, Дмитрий Фоминенков, Dima Eff.
+Russian version: https://dimaeff.github.io/ru/
 
 Full-Stack Developer — Node.js / Go / React | AI-augmented delivery
 

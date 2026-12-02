@@ -152,6 +152,8 @@
   ],
   "meta": {
     "canonical": "https://dimaeff.github.io/",
+    "russianVersion": "https://dimaeff.github.io/ru/",
+    "alternateNames": ["Dmitry Fominenkov", "Дмитрий Фоминенков", "Dima Eff"],
     "lastModified": "2026-12-02",
     "version": "1.0.0",
     "note": "Full-stack developer open to remote worldwide; available for a paid one-week trial."

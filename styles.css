@@ -13,6 +13,7 @@ html {
   --bg: #ffffff;
   --fg: #111111;
   --link: #111111;
+  --muted: #6b6b6b;
   --selection: #b3d7ff;
   --font: "SF Mono", ui-monospace, Menlo, Monaco, "Cascadia Mono", "Roboto Mono", monospace;
 }
@@ -22,6 +23,7 @@ html {
     --bg: #1e1e1e;
     --fg: #e6e6e6;
     --link: #e6e6e6;
+    --muted: #9a9a9a;
     --selection: #264f78;
   }
 }
@@ -158,9 +160,19 @@ section > ul {
   max-width: 72ch;
 }
 
+.lang-switch {
+  margin-top: 1.6em;
+}
+
+.alt-names {
+  margin-top: 0;
+  color: var(--muted);
+}
+
 .skills > div {
   display: grid;
-  grid-template-columns: 14ch minmax(0, 1fr);
+  grid-template-columns: minmax(14ch, max-content) minmax(0, 1fr);
+  column-gap: 1ch;
 }
 
 .skills dt,
