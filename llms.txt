@@ -1,0 +1,28 @@
+# Dmitry Fominienkov — Full-Stack Developer
+
+> CV of Dmitry Fominienkov: full-stack developer (Node.js / Go / React) with 5+ years
+> of experience. Builds an edtech platform at iSmart and runs a multi-agent delivery
+> pipeline that takes tasks from spec to E2E-verified pull requests. Based in Da Nang,
+> Vietnam (UTC+7), open to remote worldwide.
+
+## Key facts
+
+- 5+ years of professional experience (5 years 4 months as of 2026).
+- Current role: Full-Stack Developer at iSmart (EdTech, Moscow, remote), Jan 2024 – present.
+- Previous roles: Vizone (Aug 2022 – Dec 2023), Ubooking (Oct – Nov 2023),
+  ITransition (Nov 2021 – Aug 2022), freelance frontend (Jun – Sep 2021).
+- Stack: TypeScript, JavaScript, Go; React 18, Next.js 14; Node.js, Bun, Express,
+  GraphQL, tRPC, BullMQ, Strapi; PostgreSQL, MongoDB, Redis, ClickHouse, Prisma, TypeORM;
+  Docker, Kubernetes, Drone CI, Nginx, Yandex Cloud; Claude Code, Cursor, multi-agent
+  pipelines, MCP.
+- Languages: Russian (native), English (B1, professional working proficiency).
+- Availability: open to remote worldwide; available for a paid one-week trial.
+- Contact: fominienkovd@yandex.ru | Telegram @DimaEff | +84 387 235 417 |
+  github.com/DimaEff
+
+## CV representations
+
+- [CV page](https://dimaeff.github.io/): human-readable HTML CV with semantic markup.
+- [Full CV in Markdown](https://dimaeff.github.io/llms-full.txt): complete CV text for LLMs.
+- [Structured CV, JSON Resume](https://dimaeff.github.io/cv.json): machine-readable fields.
+- [Original plain text](https://dimaeff.github.io/cv.txt): exact whitespace and separators.

@@ -1,0 +1,159 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Dmitry Fominienkov",
+    "label": "Full-Stack Developer — Node.js / Go / React | AI-augmented delivery",
+    "email": "fominienkovd@yandex.ru",
+    "phone": "+84 387 235 417",
+    "url": "https://dimaeff.github.io/",
+    "summary": "Full-stack developer with 5+ years of experience, currently building an edtech platform at iSmart. My edge is AI-augmented delivery: I engineered a multi-agent pipeline that takes tasks from spec to E2E-verified PRs — agents write most of the code, tests and docs; I architect, review and own the result. I improve the pipeline with hard statistics, not vibes: 60% runtime reduction, release blockers caught before merge. Comfortable across the whole stack: backend (Node.js, Go, PostgreSQL, Redis, MongoDB, ClickHouse), frontend (React, Next.js), infra (K8s, CI/CD).",
+    "location": {
+      "city": "Da Nang",
+      "countryCode": "VN"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "DimaEff",
+        "url": "https://github.com/DimaEff"
+      },
+      {
+        "network": "Telegram",
+        "username": "DimaEff",
+        "url": "https://t.me/DimaEff"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "iSmart",
+      "position": "Full-Stack Developer",
+      "startDate": "2024-01",
+      "summary": "EdTech, Moscow (remote). Interactive learning platform (\"trainer\" tutor): client + server in a monorepo wired via GraphQL and tRPC. Stack: TypeScript, Node.js/Bun, Go, React 18, Next.js 14, Strapi, GraphQL, tRPC, BullMQ, PostgreSQL, MongoDB, Redis, ClickHouse, K8s, Docker, Drone CI.",
+      "highlights": [
+        "Built a multi-agent development pipeline (requirements -> research -> architecture -> implementation loops -> independent review -> E2E verification -> PR with CI). Agents produce code, tests and docs; I design the system, review everything and stay accountable.",
+        "Track pipeline effectiveness with per-stage statistics (what actually catches bugs, where time goes) and cut what doesn't pay off.",
+        "Sped up the pipeline 60% (301.6s -> 119.6s): biome over eslint+prettier, bun over yarn, incremental TS type builds — every change measured before adoption, kept only real wins without regressions.",
+        "E2E verification runs against real environments (browser + API + DB checks) and catches blocker-level issues before they reach production.",
+        "Migrated legacy MongoDB to PostgreSQL: audited collections, normalized schemas, wrote Go data-migration scripts.",
+        "Sped up a pathological PostgreSQL query by 2000x.",
+        "Session-tracker service, end to end: spotted a CPU hotspot, traced it in prod profiles (~85% of the load was one full-keyspace scan), benchmarked, optimized, and extrapolated the effect to prod (peak CPU ~1.5 -> ~0.2 cores, Redis 14.6k -> ~30 cmd/s). Verified on a replay of 3.9M prod events: zero output diffs. Full write-up in an HTML report.",
+        "Built a sandboxed code-executor service in Go.",
+        "Self-healing videoconferencing service on BullMQ + Redis.",
+        "Integrated vector search.",
+        "Synced two application instances via Redis queues.",
+        "Migrated TypeORM to Prisma with a proper migration flow.",
+        "Landing on Next.js + Strapi: full SSG re-rendering via webhooks, multi-environment deploys through Drone.",
+        "Set up periodic CI test runs (Drone + K8s + Docker).",
+        "Built a prod-like staging environment used as a release gate."
+      ]
+    },
+    {
+      "name": "Vizone",
+      "position": "Full-Stack Developer",
+      "startDate": "2022-08",
+      "endDate": "2023-12",
+      "summary": "St. Petersburg. LiDAR point-cloud viewer + taxi-tracking web platform. Stack: React 17, MobX, MUI, ArcGIS, Node.js, PostgreSQL.",
+      "highlights": [
+        "Fixed circular MobX store dependencies with the root-store pattern.",
+        "Reorganized a chaotic codebase into a clear, maintainable architecture.",
+        "Major React refactor: extracted components, slot-based API, Storybook."
+      ]
+    },
+    {
+      "name": "Ubooking",
+      "position": "Frontend Developer",
+      "startDate": "2023-10",
+      "endDate": "2023-11",
+      "summary": "St. Petersburg. Admin panel for a property-rental platform. Stack: React 18, MobX, Radix UI, Google Maps.",
+      "highlights": [
+        "Google Maps + address autocomplete inside complex interdependent forms.",
+        "Introduced TypeScript usage standards."
+      ]
+    },
+    {
+      "name": "ITransition",
+      "position": "Junior Software Developer",
+      "startDate": "2021-11",
+      "endDate": "2022-08",
+      "summary": "St. Petersburg. Admin panel for UK property insurance; large team. Stack: React 17, MobX, MUI, Strapi 3.",
+      "highlights": [
+        "Built a tooltip / text-overflow system for table cells — eliminated a whole class of UI bugs for good."
+      ]
+    },
+    {
+      "name": "Freelance",
+      "position": "Frontend Developer",
+      "startDate": "2021-06",
+      "endDate": "2021-09",
+      "highlights": [
+        "Country-house marketplace on Firebase: designed and built the admin panel UX/UI myself.",
+        "Doctor-appointment app in Flutter; LED-control app layout."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "National Mineral Resources University (\"Gorny\"), St. Petersburg",
+      "endDate": "2023"
+    },
+    {
+      "institution": "BEA",
+      "studyType": "English course",
+      "endDate": "2023"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": ["TypeScript", "JavaScript", "Go"]
+    },
+    {
+      "name": "Frontend",
+      "keywords": ["React 18", "Next.js 14", "MobX", "MUI", "Radix UI", "Storybook"]
+    },
+    {
+      "name": "Backend",
+      "keywords": ["Node.js", "Bun", "Express", "GraphQL", "tRPC", "BullMQ", "Socket.io", "Strapi"]
+    },
+    {
+      "name": "Data",
+      "keywords": ["PostgreSQL", "MongoDB", "Redis", "ClickHouse", "SQL / PL-pgSQL", "Prisma", "TypeORM", "vector search"]
+    },
+    {
+      "name": "Infra",
+      "keywords": ["Docker", "Kubernetes", "Drone CI", "Nginx", "Yandex Cloud"]
+    },
+    {
+      "name": "AI tooling",
+      "keywords": ["Claude Code", "Cursor", "multi-agent pipelines", "MCP"]
+    },
+    {
+      "name": "Other",
+      "keywords": ["ArcGIS", "Google Maps API", "Flutter (basic)"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Russian",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "B1 (professional working proficiency)"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Goste",
+      "description": "KV storage engine written from scratch in Go. A learning project focused on Go, infra-style programming and disciplined testing: no storage libraries, with documented reasoning. Bitcask-style append-only store: length-prefixed binary records, in-memory hash index rebuilt from the log on startup, offset reads. Engines sit behind interfaces and share one test harness; benchmark matrix spans 1K–10M keys x S/M/L values; the README tracks a metrics plan (p99, IOPS, GC pauses, allocs/op) and open problems.",
+      "url": "https://github.com/DimaEff/goste"
+    }
+  ],
+  "meta": {
+    "canonical": "https://dimaeff.github.io/",
+    "lastModified": "2026-12-02",
+    "version": "1.0.0",
+    "note": "Full-stack developer open to remote worldwide; available for a paid one-week trial."
+  }
+}

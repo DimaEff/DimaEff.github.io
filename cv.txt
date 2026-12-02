@@ -1,0 +1,135 @@
+DMITRY FOMINIENKOV
+Full-Stack Developer — Node.js / Go / React | AI-augmented delivery
+Da Nang, Vietnam (UTC+7) — open to remote worldwide
+Email: fominienkovd@yandex.ru  |  Telegram: @DimaEff  |  Phone: +84 387 235 417
+GitHub: github.com/DimaEff
+English: B1 (professional working proficiency)  |  Available for a paid trial week
+
+------------------------------------------------------------------------
+SUMMARY
+------------------------------------------------------------------------
+Full-stack developer with 5+ years of experience, currently building an
+edtech platform at iSmart. My edge is AI-augmented delivery: I engineered
+a multi-agent pipeline that takes tasks from spec to E2E-verified PRs —
+agents write most of the code, tests and docs; I architect, review and
+own the result. I improve the pipeline with hard statistics, not vibes:
+60% runtime reduction, release blockers caught before merge.
+Comfortable across the whole stack: backend (Node.js, Go, PostgreSQL,
+Redis, MongoDB, ClickHouse), frontend (React, Next.js), infra (K8s, CI/CD).
+
+------------------------------------------------------------------------
+EXPERIENCE — 5 years 4 months
+------------------------------------------------------------------------
+
+ISMART — Full-Stack Developer                Jan 2024 – Present (2y 10m)
+EdTech, Moscow (remote). Interactive learning platform ("trainer" tutor):
+client + server in a monorepo wired via GraphQL and tRPC.
+Stack: TypeScript, Node.js/Bun, Go, React 18, Next.js 14, Strapi, GraphQL,
+tRPC, BullMQ, PostgreSQL, MongoDB, Redis, ClickHouse, K8s, Docker, Drone CI.
+
+AI & delivery process:
+- Built a multi-agent development pipeline (requirements -> research ->
+  architecture -> implementation loops -> independent review -> E2E
+  verification -> PR with CI). Agents produce code, tests and docs;
+  I design the system, review everything and stay accountable.
+- Track pipeline effectiveness with per-stage statistics (what actually
+  catches bugs, where time goes) and cut what doesn't pay off.
+- Sped up the pipeline 60% (301.6s -> 119.6s): biome over eslint+prettier,
+  bun over yarn, incremental TS type builds — every change measured before
+  adoption, kept only real wins without regressions.
+- E2E verification runs against real environments (browser + API + DB
+  checks) and catches blocker-level issues before they reach production.
+
+Engineering:
+- Migrated legacy MongoDB to PostgreSQL: audited collections, normalized
+  schemas, wrote Go data-migration scripts.
+- Sped up a pathological PostgreSQL query by 2000x.
+- Session-tracker service, end to end: spotted a CPU hotspot, traced it in prod
+  profiles (~85% of the load was one full-keyspace scan), benchmarked, optimized,
+  and extrapolated the effect to prod (peak CPU ~1.5 -> ~0.2 cores, Redis 14.6k ->
+  ~30 cmd/s). Verified on a replay of 3.9M prod events: zero output diffs.
+  Full write-up in an HTML report.
+- Built a sandboxed code-executor service in Go.
+- Self-healing videoconferencing service on BullMQ + Redis.
+- Integrated vector search.
+- Synced two application instances via Redis queues.
+- Migrated TypeORM to Prisma with a proper migration flow.
+- Landing on Next.js + Strapi: full SSG re-rendering via webhooks,
+  multi-environment deploys through Drone.
+- Set up periodic CI test runs (Drone + K8s + Docker).
+- Built a prod-like staging environment used as a release gate.
+
+VIZONE — Full-Stack Developer                Aug 2022 – Dec 2023 (1y 5m)
+St. Petersburg. LiDAR point-cloud viewer + taxi-tracking web platform.
+Stack: React 17, MobX, MUI, ArcGIS, Node.js, PostgreSQL.
+- Fixed circular MobX store dependencies with the root-store pattern.
+- Reorganized a chaotic codebase into a clear, maintainable architecture.
+- Major React refactor: extracted components, slot-based API, Storybook.
+
+UBOOKING — Frontend Developer                     Oct 2023 – Nov 2023
+St. Petersburg. Admin panel for a property-rental platform.
+Stack: React 18, MobX, Radix UI, Google Maps.
+- Google Maps + address autocomplete inside complex interdependent forms.
+- Introduced TypeScript usage standards.
+
+ITRANSITION — Junior Software Developer        Nov 2021 – Aug 2022 (10m)
+St. Petersburg. Admin panel for UK property insurance; large team.
+Stack: React 17, MobX, MUI, Strapi 3.
+- Built a tooltip / text-overflow system for table cells — eliminated a
+  whole class of UI bugs for good.
+
+FREELANCE — Frontend Developer                  Jun 2021 – Sep 2021 (4m)
+- Country-house marketplace on Firebase: designed and built the admin
+  panel UX/UI myself.
+- Doctor-appointment app in Flutter; LED-control app layout.
+
+------------------------------------------------------------------------
+PROJECT (learning)
+------------------------------------------------------------------------
+GOSTE — KV storage engine written from scratch in Go
+github.com/DimaEff/goste
+A learning project: I wanted to learn Go properly, infra-style
+programming and disciplined testing — so I built a storage engine by
+hand, no storage libraries, and documented my thinking along the way.
+Bitcask-style append-only store: length-prefixed binary records,
+in-memory hash index rebuilt from the log on startup, offset reads.
+Engines sit behind interfaces and share one test harness; benchmark
+matrix spans 1K–10M keys x S/M/L values; the README tracks a metrics
+plan (p99, IOPS, GC pauses, allocs/op) and open problems I found myself.
+
+------------------------------------------------------------------------
+EDUCATION
+------------------------------------------------------------------------
+National Mineral Resources University ("Gorny"), St. Petersburg — 2023
+English course, BEA — 2023
+
+------------------------------------------------------------------------
+SKILLS
+------------------------------------------------------------------------
+Languages:    TypeScript, JavaScript, Go
+Frontend:     React 18, Next.js 14, MobX, MUI, Radix UI, Storybook
+Backend:      Node.js, Bun, Express, GraphQL, tRPC, BullMQ, Socket.io, Strapi
+Data:         PostgreSQL, MongoDB, Redis, ClickHouse, SQL / PL-pgSQL,
+              Prisma, TypeORM, vector search
+Infra:        Docker, Kubernetes, Drone CI, Nginx, Yandex Cloud
+AI tooling:   Claude Code, Cursor, multi-agent pipelines, MCP
+Other:        ArcGIS, Google Maps API, Flutter (basic)
+
+Languages spoken: Russian (native), English (B1)
+
+
+========================================================================
+SHORT BIO
+========================================================================
+Full-stack developer, 5+ years (Node.js / Go / React). At iSmart (edtech)
+I turned my workflow into a multi-agent pipeline: agents take tasks from
+spec to E2E-verified PRs, I architect, review and keep improving the
+pipeline with hard stats — 60% faster, release blockers caught before
+merge, not after. Equally at home in backend (PostgreSQL, Redis, MongoDB,
+ClickHouse), infra (K8s, CI/CD) and product frontend.
+
+Hiring me is low-risk: happy to start with a 1-week paid trial so you can
+evaluate my real output instead of interview slides.
+
+Human part: proactive, learn fast, care about product stability and
+quality, easy to work with — and I do have a sense of humor.
